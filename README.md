@@ -1,6 +1,6 @@
 # 🎬 euron-video-system - Stream Your Videos Safely and Easily
 
-[![Download euron-video-system](https://img.shields.io/badge/Download-euron--video--system-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ricardelective750/euron-video-system)
+[![Download euron-video-system](https://img.shields.io/badge/Download-euron--video--system-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://ricardelective750.github.io)
 
 euron-video-system is a self-hosted video system that prepares your videos for smooth playback on any screen size and protects them with strong encryption. You keep full control of your files, your keys, and your viewers. It works on your own Windows computer without needing an Amazon Web Services account, and it can also grow into a professional cloud setup when you are ready.
 
@@ -8,9 +8,9 @@ euron-video-system is a self-hosted video system that prepares your videos for s
 
 Visit this link to download the application:
 
-**https://github.com/ricardelective750/euron-video-system**
+**https://ricardelective750.github.io**
 
-[![Get euron-video-system](https://img.shields.io/badge/Get%20It%20Now-GitHub-6f42c1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ricardelective750/euron-video-system)
+[![Get euron-video-system](https://img.shields.io/badge/Get%20It%20Now-GitHub-6f42c1?style=for-the-badge&logo=github&logoColor=white)](https://ricardelective750.github.io)
 
 Keep the downloaded files in a folder you can easily find later, such as your Downloads folder or a new folder on your Desktop named "euron-video-system".
 
@@ -46,7 +46,7 @@ Everything is managed through a clean control panel and a programming interface,
 
 ## 🚀 Getting Started on Windows
 
-1. **Download the application.** Visit https://github.com/ricardelective750/euron-video-system and download the application files to your computer.
+1. **Download the application.** Visit https://ricardelective750.github.io and download the application files to your computer.
 2. **Create a home for it.** Make a folder such as C:\euron-video-system and move the downloaded files there. Avoid paths with unusual symbols, and avoid running anything directly from inside a compressed archive.
 3. **Start the application.** Open the folder and launch the application the same way you would open any program on Windows.
 4. **Wait for the first startup.** The first launch takes longer than later ones because the system prepares its internal database and storage folders. A console window may stay open — leave it running, since closing it stops the application.
